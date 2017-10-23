@@ -10,3 +10,7 @@ Copy the following:
 * config\mongoose.js
 
 Start prod API server
+
+Migrate UI code
+
+Start prod UI server
