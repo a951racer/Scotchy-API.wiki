@@ -1,6 +1,9 @@
 # Prod Deployment
 
 Shut down prod API server
+
+Shut down prod UI server
+
 Copy the following:
 * /app folder
 * config\express.js
