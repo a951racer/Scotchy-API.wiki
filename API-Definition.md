@@ -1,8 +1,19 @@
+x<table>
+  <thead>
+    <tr>
+      <th><b>API</b></th>
+      <th><b>Description</b></th>
+      <th><b>Request Body</b></th>
+      <th><b>Response Body</b></th>
+    </tr>
+  </thead>
 
-API
-Description
-Request Body
-Response Body
+</table>
+
+
+
+
+
 Notes
 POST /api/scotches/notes/{scotchId}
 Adds a new note to the specified scotch
