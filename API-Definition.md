@@ -1,4 +1,4 @@
-x<table>
+<table>
   <thead>
     <tr>
       <th><b>API</b></th>
@@ -7,31 +7,38 @@ x<table>
       <th><b>Response Body</b></th>
     </tr>
   </thead>
-
+  <tr>
+    <td colspan="4"><b>Notes</b></td>
+  </tr>
+  <tr>
+    <td>POST /api/scotches/notes/{scotchId}</td>
+    <td>Adds a new note to the specified scotch</td>
+    <td>Note</td>
+    <td>Scotch</td>
+  </tr>
+  <tr>
+    <td>PUT /api/scotches/notes/{scotchId}</td>
+    <td>Updates a note for the specified scotch</td>
+    <td>Note</td>
+    <td>Scotch</td>
+  </tr>
+  <tr>
+    <td>DELETE /api/scotches/notes/{scotchId}</td>
+    <td>Removes a note from the specified scotch</td>
+    <td>Note</td>
+    <td>Scotch</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Prices</b></td>
+  </tr>
+  <tr>
+    <td>POST /api/scotches/prices/:scotchId</td>
+    <td>Add a price point to the specified scotch</td>
+    <td>Price</td>
+    <td>Scotch</td>
+  </tr>
 </table>
 
-
-
-
-
-Notes
-POST /api/scotches/notes/{scotchId}
-Adds a new note to the specified scotch
-Note
-Scotch
-PUT /api/scotches/notes/{scotchId}
-Updates a note for the specified scotch
-Note
-Scotch
-DELETE /api/scotches/notes/{scotchId}
-Removes a note from the specified scotch
-Note
-Scotch
-Prices
-POST /api/scotches/prices/:scotchId
-Add a price point to the specified scotch
-Price
-Scotch
 PUT /api/scotches/prices/:scotchId
 Updates the price point on a specified scotch
 Price
