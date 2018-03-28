@@ -1,0 +1,1 @@
+"Scotchy" was designed and built to support the hobby needs of scotch whisky enthusiasts.
