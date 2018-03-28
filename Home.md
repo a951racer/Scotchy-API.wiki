@@ -1,3 +1,7 @@
 # Welcome to the Scotchy-API wiki!
 
-[Prod Deployment Steps](https://github.com/a951racer/Scotchy-API/wiki/Prod-Deployment)
+This is a RESTful API backend supporting the CRUD operations for my "Scotchy" application.  Please see the following pages for additional details:
+
+Functional Overview
+Technical Overview
+
